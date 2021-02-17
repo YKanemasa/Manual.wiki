@@ -1,4 +1,4 @@
 ### Welcome to the Manual wiki!
 * aaa
- * bbb
+	* bbb
 * ccc
